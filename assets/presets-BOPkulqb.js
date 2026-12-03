@@ -1,0 +1,1 @@
+import{a as e,i as t,n,o as r,r as i,s as a,t as o}from"./presets-D8EUlrzt.js";export{o as MATERIAL_PRESETS,n as REACTIVE_WEAR_FORMULA,i as SMART_PRESETS,t as VFX_PRESETS,e as buildMaterialPresets,r as buildSmartPresets,a as buildVfxPresets};

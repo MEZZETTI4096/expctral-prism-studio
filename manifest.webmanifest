@@ -1,0 +1,16 @@
+{
+  "name": "Expctral Prism Studio",
+  "short_name": "Prism Studio",
+  "description": "Editor de shaders TSL e WebGPU por nós. Funciona offline depois da primeira visita ao editor.",
+  "lang": "pt-BR",
+  "start_url": "./editor",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#060709",
+  "theme_color": "#060709",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
